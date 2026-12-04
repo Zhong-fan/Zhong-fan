@@ -1,0 +1,29 @@
+name: seed visitor counter
+
+on:
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "number of increments to send"
+        required: false
+        default: "1"
+
+permissions: {}
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Bump Moe Counter
+        run: |
+          total="${{ inputs.count }}"
+          ok=0
+          fail=0
+          for i in $(seq 1 "$total"); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 10 "https://count.getloli.com/@Zhong-fan") || code="000"
+            if [ "$code" = "200" ]; then ok=$((ok+1)); else fail=$((fail+1)); echo "request $i -> $code"; fi
+            sleep 0.2
+          done
+          echo "successful increments: $ok / $total (failed: $fail)"
+          test "$ok" -gt 0
