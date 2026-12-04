@@ -13,6 +13,10 @@
   <img src="https://komarev.com/ghpvc/?username=Zhong-fan&amp;style=for-the-badge&amp;color=blueviolet" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="https://count.getloli.com/get/@:Zhong-fan" alt="Visitor count" />
+</p>
+
 ## Tech Stack
 
 <p align="center">
@@ -56,6 +60,7 @@
 - **Coalesced [per-row Chroma sync-state writes](https://github.com/thedotmack/claude-mem/pull/6204)** into one checkpoint flush per 250 ms window, turning the O(n²) write pattern of a large backfill into a bounded one without changing crash recovery ([#6203](https://github.com/thedotmack/claude-mem/issues/6203)).
 - **Made [hook-spool drains asynchronous and bounded](https://github.com/thedotmack/claude-mem/pull/6260)** with 256-entry parallel batches, so a backlog left by an outage no longer blocks the worker's event loop while health checks and hooks share it ([#6247](https://github.com/thedotmack/claude-mem/issues/6247)).
 - **Surfaced [expired live-observer inputs in processing status](https://github.com/thedotmack/claude-mem/pull/6394)**, so an installation can tell how much queued work the observer dropped instead of only seeing a per-prune warning in the log ([#6391](https://github.com/thedotmack/claude-mem/issues/6391)).
+- **Made [setup's 98% wait actionable](https://github.com/thedotmack/claude-mem/pull/6700)**: the scan line now names the refresh step still running, and a Continue button ends the wait at once while the refresh finishes in the background ([#6618](https://github.com/thedotmack/claude-mem/issues/6618)).
 
 ### [Super Productivity](https://github.com/super-productivity/super-productivity) <a href="https://github.com/super-productivity/super-productivity/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/super-productivity/super-productivity" height="20" /></a>
 
