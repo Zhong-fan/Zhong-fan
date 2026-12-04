@@ -7,11 +7,9 @@
   <a href="https://x.com/Jidechizhongfan"><img src="https://img.shields.io/badge/X-%40Jidechizhongfan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X: @Jidechizhongfan" /></a>
 </p>
 
-<p align="center"><b>Visitor</b></p>
+## Visitors
 
-<p align="center">
-  <img src="https://count.getloli.com/@Zhong-fan" alt="Visitor count" />
-</p>
+![Visitor Count](https://count.getloli.com/@Zhong-fan)
 
 ## Tech Stack
 
