@@ -35,7 +35,7 @@
 
 ## Contributions
 
-<p align="center">Selected merged work across seven public repositories</p>
+<p align="center">Selected merged work across eight public repositories</p>
 
 ### [REA](https://github.com/morluto/rea) <a href="https://github.com/morluto/rea/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/morluto/rea" height="20" /></a>
 
@@ -65,6 +65,10 @@
 ### [Ludusavi](https://github.com/mtkennerly/ludusavi) <a href="https://github.com/mtkennerly/ludusavi/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/mtkennerly/ludusavi" height="20" /></a>
 
 - **Made the duplicates filter easier to clear** by keeping the status-row badge available after matching games are hidden or conflicts are resolved, for both backup and restore ([#655](https://github.com/mtkennerly/ludusavi/pull/655)).
+
+### [google-colab-cli](https://github.com/googlecolab/google-colab-cli) <a href="https://github.com/googlecolab/google-colab-cli/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/googlecolab/google-colab-cli" height="20" /></a>
+
+- **Fixed [`colab ssh` failing on every fresh runtime](https://github.com/googlecolab/google-colab-cli/pull/325)** by suppressing the `Origin` header `websocket-client` sent on the `/colab/ssh` upgrade, which the runtime began rejecting with HTTP 403 on 2026-12-02 ([#320](https://github.com/googlecolab/google-colab-cli/issues/320)).
 
 ### [ooosplat](https://github.com/ooolabdev/ooosplat) <a href="https://github.com/ooolabdev/ooosplat/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/ooolabdev/ooosplat" height="20" /></a>
 
