@@ -37,7 +37,7 @@
 
 ## 贡献
 
-<p align="center">在八个公开仓库中已合并的部分工作</p>
+<p align="center">在若干个仓库中已合并的部分工作</p>
 
 ### [google-colab-cli](https://github.com/googlecolab/google-colab-cli) <a href="https://github.com/googlecolab/google-colab-cli/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/googlecolab/google-colab-cli" height="20" /></a> <img alt="Official Google project" src="https://img.shields.io/badge/Google-official-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white" height="20" />
 
