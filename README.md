@@ -37,7 +37,7 @@
 
 ## Contributions
 
-<p align="center">Selected merged work across eight public repositories</p>
+<p align="center">Selected merged work across several public repositories</p>
 
 ### [google-colab-cli](https://github.com/googlecolab/google-colab-cli) <a href="https://github.com/googlecolab/google-colab-cli/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/googlecolab/google-colab-cli" height="20" /></a> <img alt="Official Google project" src="https://img.shields.io/badge/Google-official-4285F4?style=flat-square&amp;logo=google&amp;logoColor=white" height="20" />
 
