@@ -9,10 +9,6 @@
   <a href="https://x.com/Jidechizhongfan"><img src="https://img.shields.io/badge/X-%40Jidechizhongfan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X: @Jidechizhongfan" /></a>
 </p>
 
-## Visitors
-
-![Visitor Count](https://count.getloli.com/@Zhong-fan)
-
 ## Tech Stack
 
 <p align="center">
@@ -89,6 +85,10 @@
 
 [More merged contributions](https://github.com/pulls?q=is%3Apr+author%3AZhong-fan+is%3Amerged)
 
+
+## Visitors
+
+![Visitor Count](https://count.getloli.com/@Zhong-fan)
 
 ---
 
