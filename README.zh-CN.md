@@ -9,10 +9,6 @@
   <a href="https://x.com/Jidechizhongfan"><img src="https://img.shields.io/badge/X-%40Jidechizhongfan-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X: @Jidechizhongfan" /></a>
 </p>
 
-## 访客
-
-![访客数](https://count.getloli.com/@Zhong-fan)
-
 ## 技术栈
 
 <p align="center">
@@ -89,6 +85,10 @@
 
 [更多已合并的贡献](https://github.com/pulls?q=is%3Apr+author%3AZhong-fan+is%3Amerged)
 
+
+## 访客
+
+![访客数](https://count.getloli.com/@Zhong-fan)
 
 ---
 
