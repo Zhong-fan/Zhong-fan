@@ -48,6 +48,9 @@
 - **Implemented classic iNES region inspection and extraction** ([#2087](https://github.com/morluto/rea/pull/2087)), merged through [#2816](https://github.com/morluto/rea/pull/2816).
 - **Fixed [JDK discovery for Windows Ghidra](https://github.com/morluto/rea/pull/14654)** when `JAVA_HOME` is unset, resolving `java.exe` through the caller's `PATH` instead of failing admission with `runtime_unavailable` / Win32 87 ([#14611](https://github.com/morluto/rea/issues/14611)).
 
+### [CC Switch](https://github.com/farion1231/cc-switch) <a href="https://github.com/farion1231/cc-switch/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/farion1231/cc-switch" height="20" /></a>
+
+- **Fixed [tool detection after a failed probe](https://github.com/farion1231/cc-switch/pull/8396)**: failures now expire after 30 seconds instead of sitting in the ten-minute result cache, re-check when the page is focused or becomes visible, and no longer report a working CLI as "not installed" or block its install entry.
 ### [claude-mem](https://github.com/thedotmack/claude-mem) <a href="https://github.com/thedotmack/claude-mem/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/thedotmack/claude-mem" height="20" /></a>
 
 - **Made failed [post-delete Chroma cleanups retryable](https://github.com/thedotmack/claude-mem/pull/5673)**, so documents left behind by an outage are recorded in the sync checkpoint and drained by the next backfill or the first reconnect ([#5664](https://github.com/thedotmack/claude-mem/issues/5664)).
@@ -67,6 +70,7 @@
 ### [Ludusavi](https://github.com/mtkennerly/ludusavi) <a href="https://github.com/mtkennerly/ludusavi/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/mtkennerly/ludusavi" height="20" /></a>
 
 - **Made the duplicates filter easier to clear** by keeping the status-row badge available after matching games are hidden or conflicts are resolved, for both backup and restore ([#655](https://github.com/mtkennerly/ludusavi/pull/655)).
+- **Kept the previous backup when a save file cannot be read** by staging every file into unique temporary siblings and only rotating the old backup into place after all reads succeed, so a failed backup no longer destroys the last good copy ([#675](https://github.com/mtkennerly/ludusavi/pull/675), fixes [#666](https://github.com/mtkennerly/ludusavi/issues/666)).
 
 ### [ooosplat](https://github.com/ooolabdev/ooosplat) <a href="https://github.com/ooolabdev/ooosplat/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/ooolabdev/ooosplat" height="20" /></a>
 
