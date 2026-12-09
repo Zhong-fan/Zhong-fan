@@ -48,6 +48,9 @@
 - **实现了经典 iNES 容器区域的检查与抽取**（[#2087](https://github.com/morluto/rea/pull/2087)），经 [#2816](https://github.com/morluto/rea/pull/2816) 合入主线。
 - **修复了 [Windows 上 Ghidra 的 JDK 发现](https://github.com/morluto/rea/pull/14654)**：`JAVA_HOME` 未设置时通过调用方的 `PATH` 解析 `java.exe`，不再以 `runtime_unavailable` / Win32 87 失败（[#14611](https://github.com/morluto/rea/issues/14611)）。
 
+### [CC Switch](https://github.com/farion1231/cc-switch) <a href="https://github.com/farion1231/cc-switch/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/farion1231/cc-switch" height="20" /></a>
+
+- **修复了[工具探测失败后的缓存与重试](https://github.com/farion1231/cc-switch/pull/8396)**：失败结果不再和成功结果一起缓存十分钟，超过 30 秒即可在重新进入页面、窗口聚焦或恢复可见时重查，页面可见时还会自动重试一次；版本缺失改为显示「未检测到」，不再等同于未安装并挡住安装入口。
 ### [claude-mem](https://github.com/thedotmack/claude-mem) <a href="https://github.com/thedotmack/claude-mem/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/thedotmack/claude-mem" height="20" /></a>
 
 - **让失败后的 [Chroma 删除清理可以重试](https://github.com/thedotmack/claude-mem/pull/5673)**：断连期间没清掉的文档会记入同步检查点，由下一次 backfill 或首次重连消费（[#5664](https://github.com/thedotmack/claude-mem/issues/5664)）。
@@ -67,6 +70,7 @@
 ### [Ludusavi](https://github.com/mtkennerly/ludusavi) <a href="https://github.com/mtkennerly/ludusavi/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/mtkennerly/ludusavi" height="20" /></a>
 
 - **让重复项筛选更容易清除**：匹配的游戏被隐藏或冲突解决后，状态行的徽标仍然保留，备份与恢复都适用（[#655](https://github.com/mtkennerly/ludusavi/pull/655)）。
+- **保存文件读不出来时保留上一份备份**：simple 与 zip 两种格式都先把文件写到唯一的临时文件，全部读取成功后才替换旧备份；读取失败时旧备份和 mapping 保持原样（[#675](https://github.com/mtkennerly/ludusavi/pull/675)，修复 [#666](https://github.com/mtkennerly/ludusavi/issues/666)）。
 
 ### [ooosplat](https://github.com/ooolabdev/ooosplat) <a href="https://github.com/ooolabdev/ooosplat/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/ooolabdev/ooosplat" height="20" /></a>
 
