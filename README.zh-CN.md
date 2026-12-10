@@ -47,6 +47,7 @@
 - **参与修复了内联 `Evidence` 准入**：在解析前拒绝 accessor 与可执行数组元素，并为数组准入设定上界。该工作已并入 [#3613](https://github.com/morluto/rea/pull/3613)。
 - **实现了经典 iNES 容器区域的检查与抽取**（[#2087](https://github.com/morluto/rea/pull/2087)），经 [#2816](https://github.com/morluto/rea/pull/2816) 合入主线。
 - **修复了 [Windows 上 Ghidra 的 JDK 发现](https://github.com/morluto/rea/pull/14654)**：`JAVA_HOME` 未设置时通过调用方的 `PATH` 解析 `java.exe`，不再以 `runtime_unavailable` / Win32 87 失败（[#14611](https://github.com/morluto/rea/issues/14611)）。
+- **把 [WSL2 记录为 Kuna provider 在 Windows 上的可用路径](https://github.com/morluto/rea/pull/18346)**：主机不支持时的提示现在会点名 WSL2，同时仍然明确拒绝原生 Windows（[#18241](https://github.com/morluto/rea/issues/18241)）。
 
 ### [CC Switch](https://github.com/farion1231/cc-switch) <a href="https://github.com/farion1231/cc-switch/stargazers"><img alt="GitHub stars" src="https://badgen.net/github/stars/farion1231/cc-switch" height="20" /></a>
 
